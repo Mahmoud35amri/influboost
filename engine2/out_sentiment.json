@@ -1,0 +1,1572 @@
+{
+  "username": "saadlamjarred1",
+  "platform": "instagram",
+  "avg_post_sentiment": 0.6732,
+  "avg_comment_sentiment": 0.861,
+  "sentiment_consistency": 0.465,
+  "darija_ratio": 0.2,
+  "post_sentiments": [
+    {
+      "text_id": "3870225252944850265",
+      "text_snippet": "#Bezaf OUT NOW only on @playdmfofficial Youtube channel. \n\n#saadlamjarred #shehnaazgill #nehakakkar",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.9914827346801758,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "3869830964656048984",
+      "text_snippet": "Your new favourite fusion is live 😍\nCheck it out!!\n\n📌 #Bezaf OUT NOW only on @playdmfofficial Youtub",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.9184243679046631,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "3873659618065232950",
+      "text_snippet": "Moroccan soul 🇲🇦\nAgafay… first time. calm, raw, real ✨ #الله_يبارك_فعمر_سيدي🇲🇦 #bezaf #saadlamjarred",
+      "sentiment_score": 0.950034499168396,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.950034499168396,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "3883073461410629101",
+      "text_snippet": "From Morocco to you, all love 🇲🇦🔥✨ #بلادي #bezaf #saadlamjarred1 #saadlamjarred",
+      "sentiment_score": 0.9700313210487366,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.9700313210487366,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "3881653762268179170",
+      "text_snippet": "🤴🖤👸💫 #bezaf #saadlamjarred #shehnaazgill #nehakakkar #saadlamjarred1",
+      "sentiment_score": 0.92,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.92,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "3879511281820530931",
+      "text_snippet": "القلب الكبير و تواضع شخصيا نحبك فالله أخونا سعد ❤️🙏",
+      "sentiment_score": 0.9890795350074768,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.9890795350074768,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "3879479745880905052",
+      "text_snippet": "نحبك بزاف و حبيتك بزاف و غنحبك بزاف 🖤🤴💫#saadlamjarred1 #saadlamjarred @saadlamjarred1 #nehakakkar #s",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.94,
+      "language_detected": "mixed"
+    },
+    {
+      "text_id": "3879051046597173855",
+      "text_snippet": "تشرفنا اليوم بزيارة أخونا سعد لمجرد  قمة التواضع #غامر",
+      "sentiment_score": 0.9726784825325012,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.9726784825325012,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "3878908424283587263",
+      "text_snippet": "In the bosom of nature, life smiles 🪻💜\n\n🎶Yeah that’s moroccan youyou baby 🇲🇦\n #سعد_لمجرد_العالمي @sa",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.99,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "3878860532602122969",
+      "text_snippet": "This song✨ #bezaf #transition #reels #explorepage #bangladesh  @saadlamjarred1",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "post",
+      "parent_post_id": "",
+      "confidence": 0.8707795739173889,
+      "language_detected": "english"
+    }
+  ],
+  "comment_sentiments": [
+    {
+      "text_id": "18402683701198571",
+      "text_snippet": "Gulli mata never can beat",
+      "sentiment_score": -0.95,
+      "sentiment_label": "negative",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18103704125312430",
+      "text_snippet": "Jennifer winget bnne ki kosis chl rahi hai 🤣🤣🤣😉",
+      "sentiment_score": 0.9911811351776123,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9911811351776123,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18087697039995207",
+      "text_snippet": "Looking absolutely stunning Shehnaaz Gill 🔥❤️",
+      "sentiment_score": 0.9753701090812683,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9753701090812683,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17893661940307886",
+      "text_snippet": "It's Giving Twinflame Vibe❤️‍🔥",
+      "sentiment_score": 0.9843682646751404,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9843682646751404,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18386839201086306",
+      "text_snippet": "🔥❤️",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18130483234487790",
+      "text_snippet": "ألف مبروك المعلم 😍😍😍😍😍🔥🔥🔥🔥👏👏👏",
+      "sentiment_score": 0.9939625859260559,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9939625859260559,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18111785041700328",
+      "text_snippet": "Only Shreya Ghoshal❤️",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18329716135223577",
+      "text_snippet": "The way shehnaaz eats up both hawtness and cuteness at a time is insane🥰",
+      "sentiment_score": 0.9343330264091492,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9343330264091492,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18074557394552879",
+      "text_snippet": "🔥🔥🔥🔥🔥🔥 ابدااااع غزالي 🤗🤗",
+      "sentiment_score": 0.9906463623046875,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9906463623046875,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "17896863999280935",
+      "text_snippet": "👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18126536821585764",
+      "text_snippet": "Amazing song 😍 we are streaming and loving this beautiful track of love. @shehnaazgill @saadlamjarre",
+      "sentiment_score": 0.9896175265312195,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.9896175265312195,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18019250867658255",
+      "text_snippet": "😍😍😍😍🔥🔥🔥🔥",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18319472998268549",
+      "text_snippet": "Worldwide trending 😍",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18098712632004421",
+      "text_snippet": "😍😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18580428802041525",
+      "text_snippet": "Sana ❣️❣️",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3870225252944850265",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18572100310015961",
+      "text_snippet": "🥰❤️❤️❤️مبروك اخي  الغالي",
+      "sentiment_score": 0.9920775294303894,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9920775294303894,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "17941068843016100",
+      "text_snippet": "سعد، هناك عناصر من الشِّرك في الأغنية (ربّ تو ميرا) — معناها: “أنت إلهي”، أستغفر الله.",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9941184520721436,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18136864480521378",
+      "text_snippet": "Congratulations habibiiiiiii, what a piece of art ❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+      "sentiment_score": 0.9916930794715881,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9916930794715881,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18099691438790807",
+      "text_snippet": "❤❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18085876490366322",
+      "text_snippet": "Your voice is magic, I teared my eyes because of him 😭✨",
+      "sentiment_score": 0.8577589392662048,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.8577589392662048,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18117375316674757",
+      "text_snippet": "Saad why you sad you are not bad❤️",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18080375543387617",
+      "text_snippet": "Congrats Saadouch 👏🔥",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18111120229828532",
+      "text_snippet": "You're looking like a Badshah of Arab 😭😍😍🔥",
+      "sentiment_score": 0.9878724813461304,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9878724813461304,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17887260939469274",
+      "text_snippet": "يا حبيبي على صوتك احساسك حضورك وانسجامك بين الفنانات وااااااو سعد برافو يا روووح الروووح 👏👏👏👏👏😍😍",
+      "sentiment_score": 0.9925462603569031,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9925462603569031,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18061033451698196",
+      "text_snippet": "مبرررروك 🔥🔥🔥🔥",
+      "sentiment_score": 0.9870277643203735,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9870277643203735,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18581524675017227",
+      "text_snippet": "Congratulations Saad your the World Best Moroccan Artist Saad Beauty Soo Nice Saad Superb Love you S",
+      "sentiment_score": 0.9933269023895264,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9933269023895264,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17953651293120365",
+      "text_snippet": "😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17987222717975313",
+      "text_snippet": "Tgomiz 😂😂😂😂",
+      "sentiment_score": 0.9902436137199402,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.9902436137199402,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18080229767613120",
+      "text_snippet": "Shehnaaaz😍",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18200558488341609",
+      "text_snippet": "THIS DUO = EMOTIONS + FIRE 😭🔥 Neha Kakkar × Shehnaaz Gill just BROKE the internet 💣💖 ICONIC COMEBACK",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3869830964656048984",
+      "confidence": 0.94,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17850075615675162",
+      "text_snippet": "כי אין על מרוקו היפה וטובה ולכן סעד 👑💕משקף את הערכים שיש במרוקו ושיש באהבה♥️🇮🇱🇲🇦🪬",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17854689096650134",
+      "text_snippet": "🇲🇦",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18119320120711456",
+      "text_snippet": "बगैर हिंदी के साद भाई आप के सॉन्ग फेमस नहीं हो सकते अब । अल हिंद bigest पॉपुलेशन in the world ❤️♥️♥️",
+      "sentiment_score": 0.9838578104972839,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9838578104972839,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18094210334517111",
+      "text_snippet": "🔥🔥🔥",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18180242344381681",
+      "text_snippet": "لمن كنت تسوي اشهار انوي يمكن في 2013 ماكنت ادري انك مشهور ولا ادري انك مقني وكنا نلتقي في كازا يم عل",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9903113842010498,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18098131333835021",
+      "text_snippet": "حبيت بزاف لبس الصحراوي ديال بلدنا المغرب 🇲🇦 وحبيتك بزاف ياروح الروح ❤️❤️❤️",
+      "sentiment_score": 0.9915764927864075,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9915764927864075,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18062800979694709",
+      "text_snippet": "😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18118093606582270",
+      "text_snippet": "🔥🇲🇦❤️",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17873888538460556",
+      "text_snippet": "حبيت حبيييت كتير شو هالحلاوة هي تبارك الله على حبيبي ما احلاه 🥹🥹♥️♥️♥️✨✨",
+      "sentiment_score": 0.9920946955680847,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9920946955680847,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18061968005682339",
+      "text_snippet": "Mashallah Bro ❤️❤️❤️",
+      "sentiment_score": 0.9911532998085022,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9911532998085022,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17927046366273195",
+      "text_snippet": "Tgomiz 😂😂😂😂",
+      "sentiment_score": 0.9902436137199402,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.9902436137199402,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18126947593589923",
+      "text_snippet": "🇲🇦♥️♥️🇲🇦",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18159899671435391",
+      "text_snippet": "❤️❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18121285129557800",
+      "text_snippet": "❤️❤️♥️♥️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3873659618065232950",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17891029875462824",
+      "text_snippet": "Saad! Today is my birthday, nothing would make me happier than a greeting from you! I'm your number ",
+      "sentiment_score": 0.9854369759559631,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9854369759559631,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17946017546997749",
+      "text_snippet": "Saad lamjareed and ghita have any children's????",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9923095703125,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18321238879251431",
+      "text_snippet": "❤️❤️❤️❤️❤️❤️❤️❤️❤️😍 I love you and I love Morocco 🇲🇦 your biggest fan Eman from Iraq :) but living U",
+      "sentiment_score": 0.9933248162269592,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9933248162269592,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17854918572646942",
+      "text_snippet": "Saad i love you and i want to see.your  Beautiful Country in the Future i adore you and your music m",
+      "sentiment_score": 0.9892677664756775,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9892677664756775,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17912813733368475",
+      "text_snippet": "All love to you and your beautiful homeland ✨🇲🇦 😍😍😍😍",
+      "sentiment_score": 0.9908878803253174,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9908878803253174,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18433161532139487",
+      "text_snippet": "Amar❤️❤️❤️❤️ @saadlamjarred1",
+      "sentiment_score": 0.9910178184509277,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9910178184509277,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18069007856440584",
+      "text_snippet": "نجمنا في كل زمان ✨✨❤️",
+      "sentiment_score": 0.9852313995361328,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9852313995361328,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18102972601757031",
+      "text_snippet": "ياااا عيني 🥹♥️😍 انا بالصور و طار عقلي كيف فيديو بياخد العقل حبيبي 😍😍♥️♥️",
+      "sentiment_score": 0.9932178854942322,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9932178854942322,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18062288159427690",
+      "text_snippet": "اللهم دومها نعمة الأمن والأمان والاستقرار على بلادنا المملكة الشريفة👑👑 يااارب العالمين 🤲🤲🇲🇦🇲🇦 #ديما_",
+      "sentiment_score": 0.924207866191864,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.924207866191864,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18585060400051509",
+      "text_snippet": "Our very superrr handsome Saad 😍❤️🔥...",
+      "sentiment_score": 0.9929702877998352,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9929702877998352,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17941374345194392",
+      "text_snippet": "Very good moment ❤️",
+      "sentiment_score": 0.9856853485107422,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.9856853485107422,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18041787596783325",
+      "text_snippet": "❤️❤️😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18079006475430463",
+      "text_snippet": "❤️❤️❤️🇲🇦",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18101851612967301",
+      "text_snippet": "❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3883073461410629101",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18102883312762798",
+      "text_snippet": "❤️❤️❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17860163115582652",
+      "text_snippet": "بغيت نعرف احساس زوجته😢",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.8968629240989685,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18042350987770665",
+      "text_snippet": "❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17928083346262879",
+      "text_snippet": "العجب مراتو ماكاتغيرش والله حتا العجب",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.94,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18600762355006764",
+      "text_snippet": "﴿وَقَالَ الشَّيْطَانُ لَمَّا قُضِيَ الْأَمْرُ إِنَّ اللَّهَ وَعَدَكُمْ وَعْدَ الْحَقِّ وَوَعَدتُّكُم",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.9951298236846924,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18153744487460315",
+      "text_snippet": "🖤🖤",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18006313214888132",
+      "text_snippet": "Oh Tittiiiiiiizz🥰🫠🫠🫠🥰",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18102747479486052",
+      "text_snippet": "لحمد لله ماشي راجلي",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.8433069586753845,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18409775290177457",
+      "text_snippet": "ايوا اخويا الله يرد بك للطريق الصحيح وطريق المعقول وتبعد على هاد الهبال و فتنة ديال الدنيا إنما الحي",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.9878683090209961,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "17963091708100253",
+      "text_snippet": "رغم اختلافنا السياسي مع المغرب بصح يعجبني اغاني سعد لمجرد لانو عمرو ماقلل منا ولا سبنا فنان محترم",
+      "sentiment_score": 0.870015561580658,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.870015561580658,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "17963034426080002",
+      "text_snippet": "Beautiful ✨♥️",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18119689564634730",
+      "text_snippet": "❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18083011790628358",
+      "text_snippet": "Insane! ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "sentiment_score": 0.9933479428291321,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.9933479428291321,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18084738827624003",
+      "text_snippet": "🔥🔥",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18070477610397228",
+      "text_snippet": "الله يديم عليك الابتسامة و يزيدك نجاح ♥️",
+      "sentiment_score": 0.9873535633087158,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3881653762268179170",
+      "confidence": 0.9873535633087158,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18346688983245987",
+      "text_snippet": "تحية من تركيا . اذا ممكن تستمعون الاغنية الجديدة  النجم الكبير سعد المجرد - بزاف بطريقة تركية من تال",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.99,
+      "language_detected": "darija_arabizi"
+    },
+    {
+      "text_id": "17965237533076778",
+      "text_snippet": "تبارك على أبطال ولاد بلادي🇲🇦🇲🇦 عالميين منورين حفظكم الله ورعاكم جميعآ بما حفظ به السبع المثاني يااار",
+      "sentiment_score": 0.9855555295944214,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9855555295944214,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18359554753227506",
+      "text_snippet": "سلام عليكم خوتي خواتاتي الله يرحم ليكم الواليدين لي بغا يجيب غير لوليداتي مياكلو واخا غير ماكلة شاطت",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9197947382926941,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18014215310842103",
+      "text_snippet": "من تواضع لله رفعه 👏❤️🙌",
+      "sentiment_score": 0.9360317587852478,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9360317587852478,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18005148836909094",
+      "text_snippet": "تبارك الله على ضحكة حبيبي🥹♥️♥️♥️",
+      "sentiment_score": 0.9674283266067505,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9674283266067505,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18007039064717902",
+      "text_snippet": "ههه حتا لملك درليك قلب ❤️ بتوفيق. في المحتوى ديالك",
+      "sentiment_score": 0.9898381233215332,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9898381233215332,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18098978572997635",
+      "text_snippet": "Saad, salam is also my most favourite song by u 😊",
+      "sentiment_score": 0.9583646655082703,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9583646655082703,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18069506126659404",
+      "text_snippet": "وعليكم السلام ورحمة الله وبركاته.",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9971913695335388,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18010306472704573",
+      "text_snippet": "Congratulations, sir @saadlamjarred1 the BEZAF video has almost reached 26 million views, just 19,30",
+      "sentiment_score": 0.9853341579437256,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9853341579437256,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18100883258483898",
+      "text_snippet": "👏",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18117037759670322",
+      "text_snippet": "",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18388646533095497",
+      "text_snippet": "💐🤲❤️☝️👍خويا سعد الله يحفظك  الله يخليلك  ولديك يارب  ديما  واخد رضا 👋🇲🇦🤲☝️💐",
+      "sentiment_score": 0.9774932861328125,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9774932861328125,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18060499595705300",
+      "text_snippet": "❤️😍👏❤️❤️❤️😍😍😍👏👏👏",
+      "sentiment_score": 0.9930673837661743,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.9930673837661743,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18073158194266087",
+      "text_snippet": "Lkasorhili 👏👏❤️🔥😍😮😮🙌😂🇲🇦🇲🇦🤍🇺🇸",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879511281820530931",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18091360091016859",
+      "text_snippet": "Khwatm plakyour de gai",
+      "sentiment_score": -0.94,
+      "sentiment_label": "negative",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18108410155859018",
+      "text_snippet": "🇲🇦🇲🇦🇮🇳🇮🇳🌍🤗🤗😍😍🥰🥰😘😘👁️👁️🫂👸🏻💋🤌🏻😱☺️😘😇👑👑 wow sach mein Main Dil Se kah rahi hun kafi jyada bahut Sundar la",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.9860629439353943,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18374150164200253",
+      "text_snippet": "❤️❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18580962685018819",
+      "text_snippet": "😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18089099090521861",
+      "text_snippet": "😍😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17983608857992468",
+      "text_snippet": "❤️❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18060859595441629",
+      "text_snippet": "🔥🔥🔥❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18078928928451099",
+      "text_snippet": "😍😍😍❤️❤️❤️",
+      "sentiment_score": 0.9907991290092468,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.9907991290092468,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18123002191719953",
+      "text_snippet": "❤️❤️❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18077698001155289",
+      "text_snippet": "you are the king👑👑",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18070811171303701",
+      "text_snippet": "الأسطورة ما بتتكرر… سعد غير عن الكل 👑🔥",
+      "sentiment_score": 0.9772195219993591,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.9772195219993591,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18113061478761627",
+      "text_snippet": "❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18097533044327816",
+      "text_snippet": "😍😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18080761187631225",
+      "text_snippet": "THE BEST 👑✨",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879479745880905052",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17856399105691581",
+      "text_snippet": "الشرف كان لي بالتعرّف على إنسان رائع مثلك يحمل رسالة حقيقية في هذه الحياة الفانية.\nشكراً على إيجابيت",
+      "sentiment_score": 0.9743722081184387,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9743722081184387,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18074452283543357",
+      "text_snippet": "سعد الرجولة  ولد الشعب 😍😍😍الله يحفضو  ويسترو",
+      "sentiment_score": 0.9923477172851562,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9923477172851562,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18577290820057693",
+      "text_snippet": "سعد كيف قال الأخ محمد يجسد التواضع🤍 الله يجبر بخاطره كيف كيجبر بخاطر الناس🤲🏼❤️",
+      "sentiment_score": 0.922126293182373,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.922126293182373,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18130770316569621",
+      "text_snippet": "باين إنسان مربي و محترم 👌🏼 الله يرحم من رباه و يطول بعمرهم 🙏🏼🥰 🥀✨",
+      "sentiment_score": 0.9781864285469055,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9781864285469055,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18106909079303114",
+      "text_snippet": "🇲🇦🇲🇦🇮🇳🇮🇳🌍🤗😍🥰😘🫂👸🏻👋🏻🤳🏻 assalamu alaikum aap sabhi ko aap log sabhi ko bahut acche lag rahe ho sath mei",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9783545732498169,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "17962566803923125",
+      "text_snippet": "سعد ولد الناس و ضريف وحتى انتما الله يسهل عليكم ويرزقكم من حيت لا تحتسبون",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9490435123443604,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18072543530270307",
+      "text_snippet": "الفنان سعد المجرد قمة التواضع والاحترام  بحال والديه  من تواضع لله رفعه",
+      "sentiment_score": 0.939130961894989,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.939130961894989,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18092742334915848",
+      "text_snippet": "ولاش ديك حنية درأس ؟؟",
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9695703387260437,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18052820021709358",
+      "text_snippet": "❤️رجولة",
+      "sentiment_score": 0.968258798122406,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.968258798122406,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "17885505999485015",
+      "text_snippet": "من تواضع لله رفعه، 👏👏",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.95,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18101028233285578",
+      "text_snippet": "أنا تلاقية مع الاخ سعد المجرد في باريس بكل صراحة قمة التواضع والأخلاق مشاءالله عليه أو ربي احفضو من ",
+      "sentiment_score": 0.9751943349838257,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9751943349838257,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18091380688980556",
+      "text_snippet": "شكرا سعد المجرد على الالتفاتة لسي محمد يستاهل مسكين ومكرهت تهلا فيه 👏👏👏❤️❤️❤️",
+      "sentiment_score": 0.9914087653160095,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9914087653160095,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "17934160644057331",
+      "text_snippet": "سي سعد شخص متواضع أمحبوب المغاربة متخسرش صورتك مع هادوك الهنديات  أصافي",
+      "sentiment_score": 0.84759122133255,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.84759122133255,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18076441898400682",
+      "text_snippet": "المغرب خاصة والعالم كله اجتمعوا على حبك يا سعد لمجرد سبحان الله وبحمده سبحان الله العظيم",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.95,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "17960053211933602",
+      "text_snippet": "فاس نورات 😍😍😍😍",
+      "sentiment_score": 0.9903016686439514,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3879051046597173855",
+      "confidence": 0.9903016686439514,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18131694370558577",
+      "text_snippet": "بحبك بالزاف 💜💜❣️💜❣️💜💜",
+      "sentiment_score": 0.9929320812225342,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9929320812225342,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18099284333004192",
+      "text_snippet": "لك يؤبرني الجمال والحب كلو اللي بالعالم ❣️❣️❣️❣️❣️❣️❣️",
+      "sentiment_score": 0.991696298122406,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.991696298122406,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18577529272027834",
+      "text_snippet": "روح قلبي 😍 نورتي الانستا كله بهل وجه الحلو 🥹❤️",
+      "sentiment_score": 0.9917355179786682,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9917355179786682,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18089604062245398",
+      "text_snippet": "نحبك بزاف  ايمانيتا 😍 محلاها لبلاصة ماشاء الله 😍😍😍",
+      "sentiment_score": 0.9938430786132812,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9938430786132812,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18094976210154331",
+      "text_snippet": "روح الروح وقلب القلب 🫂🫂🫂🫂🫂",
+      "sentiment_score": 0.9547716975212097,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9547716975212097,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18081092270418049",
+      "text_snippet": "ما أحلاكي حبيبتي ربي يحفظك 🤍",
+      "sentiment_score": 0.9863730669021606,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9863730669021606,
+      "language_detected": "darija_ar"
+    },
+    {
+      "text_id": "18091169212961025",
+      "text_snippet": "دخيلا ايمانيتي الحلوة و جمالاااا 💜💜💜💜💜",
+      "sentiment_score": 0.9927167892456055,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9927167892456055,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18092555069522562",
+      "text_snippet": "بالصحة وراحة ايمانو الغزالة الفنون لله يعطيك الصحة والعافية والسلامة والغنيمة من كل شر يارب العالمين",
+      "sentiment_score": 0.9802221655845642,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9802221655845642,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18431193427189203",
+      "text_snippet": "احلى وجه و اطيب قلب 💜💜💜💜💜",
+      "sentiment_score": 0.9925691485404968,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9925691485404968,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18100996496294143",
+      "text_snippet": "Sweetheart ❤️",
+      "sentiment_score": 0.9874403476715088,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9874403476715088,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18338437396169950",
+      "text_snippet": "حبيبة قلبي ايمانيتا اطيب واحن قلب بحبك من قلبي والله🥹💗💗💗💗",
+      "sentiment_score": 0.9903252124786377,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9903252124786377,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18122895094721789",
+      "text_snippet": "😍😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18096066797115362",
+      "text_snippet": "😍😍😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17941921059189297",
+      "text_snippet": "💜 💜 💜 💜 💜 💜 💜 💜",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18080479493213888",
+      "text_snippet": "تسلملي ايمانتي ما احلاهااا💜💜💜💜",
+      "sentiment_score": 0.9933071732521057,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878908424283587263",
+      "confidence": 0.9933071732521057,
+      "language_detected": "arabic"
+    },
+    {
+      "text_id": "18068384996328889",
+      "text_snippet": "Wow❤️🔥",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17935192911226667",
+      "text_snippet": "আমি টিকটকে ভাইবোনের ভিডিও দেখে ইন্সটাগ্রাম এ এসেছি লাইক করার জন্য 😊",
+      "sentiment_score": 0.92,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.92,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17889080394468221",
+      "text_snippet": "Omg Bangladesh girl❤️❤️❤️",
+      "sentiment_score": 0.9925680160522461,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.9925680160522461,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18373435489165590",
+      "text_snippet": "Aww.. love the transition! 😍",
+      "sentiment_score": 0.9913725852966309,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.9913725852966309,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18087531878521139",
+      "text_snippet": "",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17855945019638357",
+      "text_snippet": "😍😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18084576482375788",
+      "text_snippet": "She is most talented content creator in Bangladesh ❤️",
+      "sentiment_score": 0.9889806509017944,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.9889806509017944,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18353725660236279",
+      "text_snippet": "Wow ❤️ shenaaz gil Liked",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18100953794054800",
+      "text_snippet": "😍",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18077965097167206",
+      "text_snippet": "Bangladesh 🇧🇩 Girls 🙌❤️🔥",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.94,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "17880092415558280",
+      "text_snippet": "🔥❤️",
+      "sentiment_score": 0.95,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.95,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18058581383481102",
+      "text_snippet": "Love from Bangladesh 🔥❤️",
+      "sentiment_score": 0.9884387850761414,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.9884387850761414,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18190318663366522",
+      "text_snippet": "❤️",
+      "sentiment_score": 0.99,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.99,
+      "language_detected": "unknown"
+    },
+    {
+      "text_id": "18072207647351699",
+      "text_snippet": "Shehnaaz shared it on story, girllll ✌️",
+      "sentiment_score": 0.94,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.94,
+      "language_detected": "english"
+    },
+    {
+      "text_id": "18079600226402322",
+      "text_snippet": "So beautiful",
+      "sentiment_score": 0.8537288308143616,
+      "sentiment_label": "positive",
+      "text_kind": "comment",
+      "parent_post_id": "3878860532602122969",
+      "confidence": 0.8537288308143616,
+      "language_detected": "english"
+    }
+  ]
+}

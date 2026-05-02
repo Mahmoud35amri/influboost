@@ -1,0 +1,59 @@
+{
+  "username": "fixture_ma_fashion",
+  "platform": "instagram",
+  "full_name": "Salma El Idrissi",
+  "bio": "Modest fashion 🇲🇦 | Casablanca | OOTD daily",
+  "followers": 92400,
+  "following": 891,
+  "total_posts": 521,
+  "engagement_rate": 3.12,
+  "avg_likes": 2440.0,
+  "avg_comments": 187.0,
+  "follower_growth_rate": 0.0,
+  "fake_followers_ratio": 0.0,
+  "country": "MA",
+  "city": "Casablanca",
+  "niche": "fashion",
+  "audience_age_split": {},
+  "audience_gender_split": {},
+  "audience_top_countries": {},
+  "brand_collaborations": ["@marwadress", "@zara"],
+  "posts": [
+    {
+      "post_id": "fx_ma_p1",
+      "text": "هاد الجلابة الجديدة من marwadress عجباتني بزاف 💖 شنو رأيكم؟",
+      "media_type": "carousel",
+      "likes": 3200,
+      "comments_count": 5,
+      "shares": 14,
+      "views": 0,
+      "date": "2026-04-20T17:00:00",
+      "comments": [
+        {"comment_id": "fx_ma_p1_c1", "author": "amina_chic", "text": "زوينة بزاف عليك ❤️", "likes": 22, "date": "2026-04-20T17:15:00"},
+        {"comment_id": "fx_ma_p1_c2", "author": "fatim_z", "text": "Wallah zwina! tbarkellah", "likes": 11, "date": "2026-04-20T17:30:00"},
+        {"comment_id": "fx_ma_p1_c3", "author": "user_2210", "text": "follow me", "likes": 0, "date": "2026-04-20T18:00:00"},
+        {"comment_id": "fx_ma_p1_c4", "author": "khadija_styles", "text": "machi ndiri هاد l'modèle، 3jebni l'wan", "likes": 8, "date": "2026-04-20T19:22:00"},
+        {"comment_id": "fx_ma_p1_c5", "author": "👗👗👗", "text": "🔥", "likes": 0, "date": "2026-04-20T20:00:00"}
+      ],
+      "hashtags": ["#moroccanfashion", "#jellaba", "#marwadress"],
+      "language": ""
+    },
+    {
+      "post_id": "fx_ma_p2",
+      "text": "Today's outfit was une vraie galère, le tissu était مزوق ولكن غالي بزاف 😔",
+      "media_type": "image",
+      "likes": 1890,
+      "comments_count": 2,
+      "shares": 3,
+      "views": 0,
+      "date": "2026-04-26T15:45:00",
+      "comments": [
+        {"comment_id": "fx_ma_p2_c1", "author": "khadija_styles", "text": "C'est dommage, t9emi ghir m3a marwa", "likes": 4, "date": "2026-04-26T16:00:00"},
+        {"comment_id": "fx_ma_p2_c2", "author": "amina_chic", "text": "ma3jbnich son service client", "likes": 3, "date": "2026-04-26T16:30:00"}
+      ],
+      "hashtags": ["#ootd", "#fashionfail"],
+      "language": ""
+    }
+  ],
+  "scraped_at": "2026-04-30T12:00:00"
+}

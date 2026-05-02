@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────
+   InfluBoost design tokens
+   Brand anchors: 3SG (black, white, single red accent, sharp edges)
+   App chrome:    neutral, calm, projector-friendly. Red used sparingly.
+   ───────────────────────────────────────────────────────────────────── */
+@theme {
+  /* Surfaces */
+  --color-bg: #0b0b0d;
+  --color-base: #0b0b0d;          /* legacy alias */
+  --color-surface: #14151a;
+  --color-surface-2: #1c1e25;
+  --color-border: #24272f;
+  --color-border-strong: #353945;
+
+  /* Text */
+  --color-text-primary: #f5f6f8;
+  --color-text-muted: #a8aebd;
+  --color-text-faint: #6c7384;
+
+  /* Brand — single accent, used sparingly */
+  --color-accent: #e63946;        /* 3SG red */
+  --color-accent-ink: #ffffff;
+  --color-accent-hover: #c92e3b;
+
+  /* Status (intentionally NOT red, so red stays meaningful) */
+  --color-success: #34d399;
+  --color-warning: #f5b544;
+  --color-danger: #f87171;
+  --color-info: #60a5fa;
+
+  /* Legacy aliases used by older components */
+  --color-accent-yellow: #f5b544;
+  --color-accent-magenta: #e63946;
+
+  /* Type */
+  --font-display: "Archivo Black", "Anton", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* ─── Utilities ───────────────────────────────────────────────────── */
+
+/* Eyebrow: small-caps label used everywhere for section headers */
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+  font-weight: 500;
+}
+.eyebrow-accent {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Hairline card — no shadow, just a 1px border. Sharp 2px radius. */
+.card-3sg {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  transition: border-color 140ms ease;
+}
+.card-3sg:hover {
+  border-color: var(--color-border-strong);
+}
+.card-3sg.is-interactive:hover {
+  border-color: var(--color-accent);
+}
+
+/* Section header: eyebrow + hairline rule below */
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+/* KPI underline — the one place red shows on a dashboard KPI */
+.kpi-underline {
+  position: relative;
+  padding-bottom: 0.4rem;
+}
+.kpi-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 2.25rem;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+/* Pill — used for tier, platform, status. Hairline by default. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  border: 1px solid var(--color-border);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: transparent;
+  white-space: nowrap;
+}
+.pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--color-text-faint);
+  display: inline-block;
+}
+.pill-dot.high { background: var(--color-success); }
+.pill-dot.medium { background: var(--color-warning); }
+.pill-dot.low { background: var(--color-danger); }
+.pill-dot.unknown { background: var(--color-text-faint); }
+
+/* Verdict text colors — flat, no heavy fills */
+.verdict-high { color: var(--color-success); border-color: rgba(52, 211, 153, 0.35); }
+.verdict-mid  { color: var(--color-warning); border-color: rgba(245, 181, 68, 0.35); }
+.verdict-low  { color: var(--color-danger);  border-color: rgba(248, 113, 113, 0.35); }
+.verdict-medium { color: var(--color-warning); border-color: rgba(245, 181, 68, 0.35); }
+.verdict-unknown { color: var(--color-text-muted); border-color: var(--color-border); }
+
+/* Mono numerals for scores / percentages / counts */
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* Display numerals — for the few headline KPIs */
+.display { font-family: var(--font-display); letter-spacing: -0.01em; }
+
+/* Inputs */
+input, textarea, select {
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  transition: border-color 140ms ease;
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent);
+}
+input::placeholder, textarea::placeholder {
+  color: var(--color-text-faint);
+  opacity: 1;
+}
+
+/* Primary action — used VERY sparingly (one per page max) */
+.btn-accent {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border: 1px solid var(--color-accent);
+  border-radius: 2px;
+  padding: 0.85rem 1.4rem;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: background-color 140ms ease;
+  cursor: pointer;
+}
+.btn-accent:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  padding: 0.7rem 1.2rem;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: border-color 140ms ease, color 140ms ease;
+  cursor: pointer;
+}
+.btn-ghost:hover { border-color: var(--color-accent); color: var(--color-accent); }
+
+/* Segmented control */
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.seg > button {
+  padding: 0.7rem 1.1rem;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 0;
+  border-right: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
+}
+.seg > button:last-child { border-right: 0; }
+.seg > button[data-active="true"] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+.seg > button:not([data-active="true"]):hover {
+  color: var(--color-text-primary);
+}
+
+/* Table — hairline, no zebra */
+.tbl { width: 100%; border-collapse: separate; border-spacing: 0; }
+.tbl thead th {
+  position: sticky; top: 0;
+  background: var(--color-bg);
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+  font-weight: 500;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid var(--color-border);
+}
+.tbl tbody td {
+  padding: 0.85rem 0.9rem;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+  color: var(--color-text-primary);
+  vertical-align: middle;
+}
+.tbl tbody tr:hover td { background: var(--color-surface-2); }
+
+/* Chart hairline tooltip */
+.recharts-default-tooltip {
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 2px !important;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+}
+.recharts-tooltip-label {
+  color: var(--color-text-faint) !important;
+  font-size: 10px !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+}
+.recharts-cartesian-axis-tick text {
+  fill: var(--color-text-faint) !important;
+  font-family: var(--font-mono) !important;
+  font-size: 10px !important;
+}
+
+/* Hairline divider helper */
+.hr { height: 1px; background: var(--color-border); border: 0; }

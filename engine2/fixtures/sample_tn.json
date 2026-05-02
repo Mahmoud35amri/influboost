@@ -1,0 +1,61 @@
+{
+  "username": "fixture_tn_foodie",
+  "platform": "instagram",
+  "full_name": "Yassmine Ben Salah",
+  "bio": "Foodie tunisienne 🇹🇳 | Recettes maison | Tunis",
+  "followers": 48200,
+  "following": 612,
+  "total_posts": 312,
+  "engagement_rate": 4.31,
+  "avg_likes": 1850.0,
+  "avg_comments": 124.0,
+  "follower_growth_rate": 0.0,
+  "fake_followers_ratio": 0.0,
+  "country": "TN",
+  "city": "Tunis",
+  "niche": "food",
+  "audience_age_split": {},
+  "audience_gender_split": {},
+  "audience_top_countries": {},
+  "brand_collaborations": ["@delicemilk_tn"],
+  "posts": [
+    {
+      "post_id": "fx_tn_p1",
+      "text": "اليوم طيبت كسكسي بالحوت برشا بنين 🐟❤️ راهو اللي حب يعرف الوصفة يكتبلي في الكومنتس",
+      "media_type": "image",
+      "likes": 2100,
+      "comments_count": 6,
+      "shares": 8,
+      "views": 0,
+      "date": "2026-04-22T18:30:00",
+      "comments": [
+        {"comment_id": "fx_tn_p1_c1", "author": "amel_kitchen", "text": "يعطيك الصحة بنين برشا 😍", "likes": 12, "date": "2026-04-22T18:45:00"},
+        {"comment_id": "fx_tn_p1_c2", "author": "tunisian_mom", "text": "wallah ye5i bnin barcha 7obbi nodhok aalik", "likes": 4, "date": "2026-04-22T19:02:00"},
+        {"comment_id": "fx_tn_p1_c3", "author": "user_8194", "text": "follow back", "likes": 0, "date": "2026-04-22T19:05:00"},
+        {"comment_id": "fx_tn_p1_c4", "author": "user_8194", "text": "follow back", "likes": 0, "date": "2026-04-22T19:05:30"},
+        {"comment_id": "fx_tn_p1_c5", "author": "rim_foodlover", "text": "Je vais essayer ce weekend, merci pour la recette!", "likes": 7, "date": "2026-04-22T20:11:00"},
+        {"comment_id": "fx_tn_p1_c6", "author": "haterX", "text": "ma3jbatnich, khasra l3wam", "likes": 0, "date": "2026-04-22T21:30:00"}
+      ],
+      "hashtags": ["#tunisianfood", "#kosksi", "#ramadan2026"],
+      "language": ""
+    },
+    {
+      "post_id": "fx_tn_p2",
+      "text": "صباح الخير من تونس ☕️ شو رأيكم في الكافي صباح",
+      "media_type": "image",
+      "likes": 1430,
+      "comments_count": 3,
+      "shares": 2,
+      "views": 0,
+      "date": "2026-04-25T08:10:00",
+      "comments": [
+        {"comment_id": "fx_tn_p2_c1", "author": "amel_kitchen", "text": "صباح النور 🌞", "likes": 5, "date": "2026-04-25T08:20:00"},
+        {"comment_id": "fx_tn_p2_c2", "author": "rim_foodlover", "text": "موش بالش، نحب الشاي اكثر", "likes": 2, "date": "2026-04-25T08:45:00"},
+        {"comment_id": "fx_tn_p2_c3", "author": "🌹🌹🌹", "text": "🔥🔥🔥", "likes": 0, "date": "2026-04-25T09:00:00"}
+      ],
+      "hashtags": ["#tunis", "#sba7el5ir"],
+      "language": ""
+    }
+  ],
+  "scraped_at": "2026-04-30T12:00:00"
+}

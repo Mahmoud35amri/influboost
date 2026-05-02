@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Engine 2 caches and large artifacts
+.cache/
+*.sqlite
+data/
+engine2/benchmark/tunizi_subset.jsonl
+engine2/benchmark/labeled_*.jsonl
+!engine2/benchmark/labeled_sample_5.jsonl
+
+# HuggingFace / model weights
+*.bin
+*.safetensors
+*.gguf
+.hf_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local state
+.claude/
+
+# zip drops from teammates
+*.zip
+engine2/_audit_comments.txt
+engine2/_run_log.txt
